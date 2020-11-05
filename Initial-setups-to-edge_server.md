@@ -5,6 +5,8 @@
 ```bash
 # useradd www-data
 # groupadd deploy
-# chown www-data:deploy /var/www/<project-name>
-# chown www-data:deploy /var/www/<vitrualenv-name>
+# usermod -a -G deploy www-data
+# usermod -a -G deploy <username>
+# chown <user-name>:deploy /var/www/<project-name>
+# chown <user-name>:deploy /var/www/<vitrualenv-name>
 ```
