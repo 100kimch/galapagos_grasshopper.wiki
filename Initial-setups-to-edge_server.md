@@ -3,6 +3,8 @@
 ## Setup user
 
 ```bash
-useradd www-data
-chown www-data /var/www/<project-name>
+# useradd www-data
+# groupadd deploy
+# chown www-data:deploy /var/www/<project-name>
+# chown www-data:deploy /var/www/<vitrualenv-name>
 ```
